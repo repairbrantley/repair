@@ -5,3 +5,7 @@ compatibility_date = "2024-09-23"
 [assets]
 directory = "."
 binding = "ASSETS"
+_worker.js
+wrangler.toml
+.git
+.assetsignore
