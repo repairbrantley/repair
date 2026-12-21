@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- === PRIMARY LOCAL SEO META TAGS === -->
+  <title>Brantley Repair LLC | Heavy-Duty Truck Repair &amp; Commercial Tires — Harrisburg, IL</title>
+  <meta name="description" content="Brantley Repair LLC in Harrisburg, IL provides heavy-duty truck & trailer repair, commercial tires, and farm, skid steer, combine, and mining equipment service. Open Mon-Fri 8:00 AM - 5:00 PM; Saturday by appointment only. Call Kit (618) 841-3229 or Thomas (618) 841-1778.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://brantleyrepair.com/">
+
+  <!-- === LOCAL BUSINESS JSON-LD SCHEMA === -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Brantley Repair LLC",
+    "description": "Heavy-duty truck repair, commercial tires, and farm, skid steer, combine, and mining equipment service in Harrisburg, IL. Open Mon-Fri 8:00 AM - 5:00 PM; Saturday by appointment only.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2895 US Route 45",
+      "addressLocality": "Harrisburg",
+      "addressRegion": "IL",
+      "postalCode": "62946",
+      "addressCountry": "US"
+    },
+    "telephone": "+1-618-841-3229",
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+1-618-841-3229",
+        "contactType": "operations and quotes",
+        "name": "Kit"
+      },
+      {
+        "@type": "ContactPoint",
+        "telephone": "+1-618-841-1778",
+        "contactType": "parts and tires",
+        "name": "Thomas"
+      }
+    ],
+    "email": "brantleykit@gmail.com",
+    "openingHours": "Mo-Fr 08:00-17:00",
+    "areaServed": [
+      "Harrisburg, IL",
+      "Saline County, IL",
+      "Southern Illinois"
+    ],
+    "priceRange": "$$"
+  }
+  </script>
+
+  <!-- === TAILWIND CSS CDN === -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- === GOOGLE FONT: INTER === -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    /* === STRICT COLOR PALETTE (ZERO RED ANYWHERE) === */
+    :root {
+      --obsidian: #070b12;
+      --navy-deep: #0c1829;
+      --navy-primary: #123a6f;
+      --navy-hover: #1a4b8c;
+      --gold: #d4af37;
+      --gold-bright: #f0c94f;
+      --silver: #d1d5db;
+      --silver-light: #f1f5f9;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #ffffff;
+      color: #0c1829;
+      overflow-x: hidden;
+    }
+
+    /* ZING-style top-left diagonal metallic gold accent slash */
+    .gold-slash {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 34%;
+      max-width: 420px;
+      height: 100%;
+      background: linear-gradient(135deg, #d4af37 0%, #f0c94f 55%, #b89426 100%);
+      clip-path: polygon(0 0, 100% 0, 91% 100%, 0 100%);
+      pointer-events: none;
+    }
+
+    /* Full-bleed Hero Banner with brr.jpg + rich dark navy fallback gradient */
+    .hero-fullbleed {
+      position: relative;
+      background-color: transparent;
+      background-image: linear-gradient(
+        180deg,
+        rgba(7, 11, 18, 0.72) 0%,
+        rgba(12, 24, 41, 0.60) 50%,
+        rgba(7, 11, 18, 0.84) 100%
+      );
+      z-index: 1;
+    }
+
+    /* Full-bleed CTA Banner with darker navy overlay acting as a second parallax window */
+    .cta-fullbleed {
+      position: relative;
+      background-color: transparent;
+      background-image: linear-gradient(
+        90deg,
+        rgba(7, 11, 18, 0.88) 0%,
+        rgba(12, 24, 41, 0.76) 60%,
+        rgba(7, 11, 18, 0.86) 100%
+      );
+      z-index: 1;
+    }
+
+    /* Fixed Parallax Background Layer (works reliably on desktop & iOS Safari) */
+    .parallax-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-color: #0c1829;
+      background-image:
+        url('brr.jpg'),
+        linear-gradient(
+          135deg,
+          #070b12 0%,
+          #0c1829 45%,
+          #123a6f 75%,
+          #070b12 100%
+        );
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      transform: translate3d(0, 0, 0);
+      will-change: transform;
+    }
+
+    /* Active nav link underline in metallic gold */
+    .nav-link.active {
+      color: #ffffff;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    /* Smooth dropdown animation */
+    .dropdown-panel {
+      animation: dropFade 0.16s ease-out;
+    }
+
+    @keyframes dropFade {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Service card hover lift */
+    .service-card:hover {
+      transform: translateY(-3px);
+    }
+
+    /* Gallery tile zoom hover */
+    .gallery-tile:hover img {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- FIXED PARALLAX BACKGROUND IMAGE (Hidden behind solid white/opaque sections) -->
+  <div class="parallax-bg" aria-hidden="true"></div>
+
+  <!-- ===================================================== -->
+  <!-- 1. HEADER / TOP BAR (OBSIDIAN BLACK + GOLD SLASH)     -->
+  <!-- ===================================================== -->
+  <header class="sticky top-0 z-50 bg-[#070b12] text-white shadow-xl">
+
+    <!-- DESKTOP TOP ACCENT BAR -->
+    <div class="hidden lg:block relative bg-[#070b12] border-b border-white/10 h-10">
+      <div class="gold-slash" aria-hidden="true"></div>
+      <div class="relative z-10 max-w-[1280px] mx-auto px-6 h-full flex items-center justify-end gap-2 text-[13px]">
+        <span class="text-[#d1d5db] font-medium">Request a service today &mdash;</span>
+
+        <!-- Interactive "Call Us ▾" Dropdown -->
+        <div class="relative" id="topCallWrapper">
+          <button
+            type="button"
+            id="topCallBtn"
+            onclick="toggleTopCallMenu(event)"
+            aria-expanded="false"
+            aria-haspopup="true"
+            class="inline-flex items-center gap-1 font-bold text-[#d4af37] hover:text-[#f0c94f] transition cursor-pointer"
+          >
+            <span>Call Us</span>
+            <svg id="topCallChevron" class="w-3.5 h-3.5 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+
+          <div
+            id="topCallMenu"
+            class="hidden dropdown-panel absolute right-0 mt-2 w-72 rounded bg-[#0c1829] border border-[#d4af37] shadow-2xl overflow-hidden z-50"
+            role="menu"
+            aria-labelledby="topCallBtn"
+          >
+            <a href="tel:+16188413229" role="menuitem" class="block px-4 py-3 hover:bg-[#123a6f] border-b border-white/10 transition">
+              <span class="block text-[11px] font-bold uppercase tracking-wider text-[#d4af37]">Kit &mdash; Operations &amp; Quotes</span>
+              <span class="block text-sm font-bold text-white mt-0.5">(618) 841-3229</span>
+            </a>
+            <a href="tel:+16188411778" role="menuitem" class="block px-4 py-3 hover:bg-[#123a6f] transition">
+              <span class="block text-[11px] font-bold uppercase tracking-wider text-[#d4af37]">Thomas &mdash; Parts &amp; Tires</span>
+              <span class="block text-sm font-bold text-white mt-0.5">(618) 841-1778</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN NAVIGATION BAR (Desktop + Mobile) -->
+    <div class="max-w-[1280px] mx-auto px-4 sm:px-6 h-16 lg:h-[76px] flex items-center justify-between gap-4">
+
+      <!-- MOBILE LEFT: Phone Icon Button -->
+      <button
+        type="button"
+        onclick="openCallModal()"
+        aria-label="Call Brantley Repair LLC"
+        class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-[#d4af37] hover:bg-[#f0c94f] text-[#070b12] shadow transition cursor-pointer shrink-0"
+      >
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.24 1.01l-2.21 2.2z"/>
+        </svg>
+      </button>
+
+      <!-- STACKED BRAND WORDMARK -->
+      <a href="#home" onclick="setActiveNav('home')" class="flex flex-col items-center lg:items-start leading-none select-none shrink-0">
+        <span class="text-[22px] sm:text-[26px] font-black tracking-wide text-[#d1d5db]">BRANTLEY</span>
+        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.28em] text-[#d4af37] mt-0.5">REPAIR LLC</span>
+      </a>
+
+      <!-- DESKTOP NAV LINKS -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7 text-[13px] font-bold uppercase tracking-[0.08em]">
+        <a href="#home" data-nav="home" onclick="setActiveNav('home')" class="nav-link active py-1.5 text-[#d1d5db] hover:text-[#f0c94f] transition whitespace-nowrap">Home</a>
+        <a href="#about" data-nav="about" onclick="setActiveNav('about')" class="nav-link py-1.5 text-[#d1d5db] hover:text-[#f0c94f] transition whitespace-nowrap">About Us</a>
+        <a href="#services" data-nav="services" onclick="setActiveNav('services')" class="nav-link py-1.5 text-[#d1d5db] hover:text-[#f0c94f] transition whitespace-nowrap">Services</a>
+        <a href="#gallery" data-nav="gallery" onclick="setActiveNav('gallery')" class="nav-link py-1.5 text-[#d1d5db] hover:text-[#f0c94f] transition whitespace-nowrap">Gallery</a>
+        <a href="#contact" data-nav="contact" onclick="setActiveNav('contact')" class="nav-link py-1.5 text-[#d1d5db] hover:text-[#f0c94f] transition whitespace-nowrap">Contact</a>
+      </nav>
+
+      <!-- MOBILE RIGHT: Hamburger Menu Button -->
+      <button
+        type="button"
+        id="mobileMenuBtn"
+        onclick="toggleMobileMenu()"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded text-[#d4af37] hover:bg-white/10 transition cursor-pointer shrink-0"
+      >
+        <svg id="hamburgerIcon" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="closeMenuIcon" class="w-7 h-7 hidden" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- MOBILE NAVIGATION DRAWER -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-[#0c1829] border-t border-white/10 px-5 py-4 space-y-1">
+      <a href="#home" onclick="closeMobileMenu(); setActiveNav('home')" class="block py-2.5 text-sm font-bold uppercase tracking-wider text-white hover:text-[#d4af37] border-b border-white/10">Home</a>
+      <a href="#about" onclick="closeMobileMenu(); setActiveNav('about')" class="block py-2.5 text-sm font-bold uppercase tracking-wider text-white hover:text-[#d4af37] border-b border-white/10">About Us</a>
+      <a href="#services" onclick="closeMobileMenu(); setActiveNav('services')" class="block py-2.5 text-sm font-bold uppercase tracking-wider text-white hover:text-[#d4af37] border-b border-white/10">Services</a>
+      <a href="#gallery" onclick="closeMobileMenu(); setActiveNav('gallery')" class="block py-2.5 text-sm font-bold uppercase tracking-wider text-white hover:text-[#d4af37] border-b border-white/10">Gallery</a>
+      <a href="#contact" onclick="closeMobileMenu(); setActiveNav('contact')" class="block py-2.5 text-sm font-bold uppercase tracking-wider text-white hover:text-[#d4af37]">Contact</a>
+      <div class="pt-3 mt-2 space-y-2">
+        <a href="tel:+16188413229" class="flex items-center justify-between px-4 py-2.5 rounded bg-[#070b12] border border-[#d4af37] text-sm font-bold text-white">
+          <span class="text-xs uppercase tracking-wider text-[#d4af37]">Kit &bull; Ops &amp; Quotes</span>
+          <span>(618) 841-3229</span>
+        </a>
+        <a href="tel:+16188411778" class="flex items-center justify-between px-4 py-2.5 rounded bg-[#070b12] border border-white/20 text-sm font-bold text-white">
+          <span class="text-xs uppercase tracking-wider text-[#d1d5db]">Thomas &bull; Parts &amp; Tires</span>
+          <span>(618) 841-1778</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================== -->
+    <!-- 2. FULL-BLEED HERO SECTION                            -->
+    <!-- ===================================================== -->
+    <section id="home" class="hero-fullbleed min-h-[500px] sm:min-h-[580px] lg:min-h-[640px] flex items-center justify-center px-5 py-20 sm:py-28 text-center">
+      <div class="max-w-[980px] mx-auto w-full">
+        <p class="text-xs sm:text-sm font-extrabold uppercase tracking-[0.28em] text-[#d4af37] mb-4 drop-shadow">
+          Brantley Repair LLC
+        </p>
+        <h1 class="text-[32px] sm:text-5xl lg:text-[56px] font-black uppercase leading-[1.08] tracking-tight text-white mb-9 drop-shadow-lg">
+          Reliable Repairs For Trucks &amp; Heavy Equipment &ndash; Anytime, Anywhere
+        </h1>
+        <div class="max-w-md sm:max-w-none mx-auto">
+          <button
+            type="button"
+            onclick="openCallModal()"
+            class="w-full sm:w-auto sm:min-w-[230px] bg-[#123a6f] hover:bg-[#1a4b8c] text-white font-bold text-base px-8 py-4 rounded shadow-2xl border border-transparent hover:border-[#d4af37] transition cursor-pointer"
+          >
+            Request A Service
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- 3. WHO WE ARE SECTION (CRISP WHITE)                   -->
+    <!-- ===================================================== -->
+    <section id="about" class="relative z-10 bg-white py-16 sm:py-24 px-5 text-center">
+      <div class="max-w-[780px] mx-auto">
+        <p class="text-xs sm:text-sm font-extrabold uppercase tracking-[0.3em] text-[#d4af37] mb-3">
+          Who We Are
+        </p>
+        <h2 class="text-3xl sm:text-4xl font-black text-[#0c1829] tracking-tight mb-6">
+          Brantley Repair LLC
+        </h2>
+        <p class="text-base sm:text-lg text-[#374151] leading-relaxed mb-10">
+          At Brantley Repair LLC, we specialize in keeping your semi-trucks, skid steers, combines, farm, and mining equipment running smoothly in Harrisburg, IL and across Southern Illinois. Whether in our shop or on-site, our skilled technicians provide reliable, efficient repair and maintenance services you can count on.
+        </p>
+        <div class="max-w-md sm:max-w-xs mx-auto">
+          <a
+            href="#services"
+            onclick="setActiveNav('services')"
+            class="block w-full bg-[#123a6f] hover:bg-[#1a4b8c] text-white font-bold text-base px-8 py-4 rounded shadow-md border border-transparent hover:border-[#d4af37] transition text-center"
+          >
+            Learn More
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- 4. WHAT WE OFFER — OUR PROFESSIONAL SERVICES          -->
+    <!-- ===================================================== -->
+    <section id="services" class="relative z-10 bg-[#f4f5f7] py-16 sm:py-24 px-5 border-y border-[#d1d5db]/60">
+      <div class="max-w-[1160px] mx-auto">
+        <div class="text-center mb-14">
+          <p class="text-xs sm:text-sm font-extrabold uppercase tracking-[0.3em] text-[#d4af37] mb-3">
+            What We Offer
+          </p>
+          <h2 class="text-3xl sm:text-4xl font-black text-[#0c1829] tracking-tight">
+            Our Professional Services
+          </h2>
+        </div>
+
+        <!-- 3-Column Service Card Grid with Metallic Gold Icons -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+
+          <!-- Card 1: Heavy-Duty Truck & Trailer Repair -->
+          <button
+            type="button"
+            onclick="openServiceModal('truck')"
+            class="service-card group text-left bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl border border-[#d1d5db] hover:border-[#d4af37] transition duration-200 flex flex-col p-7 cursor-pointer"
+          >
+            <div class="w-14 h-14 rounded-lg bg-[#0c1829] border border-[#d4af37]/60 flex items-center justify-center mb-6 group-hover:bg-[#123a6f] transition">
+              <svg class="w-7 h-7 text-[#d4af37]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-extrabold text-[#0c1829] mb-2.5 group-hover:text-[#123a6f] transition">Heavy-Duty Truck &amp; Trailer Repair</h3>
+            <p class="text-sm text-[#374151] leading-relaxed mb-5 flex-1">
+              Semi-trucks, trailers, diesel diagnostics, brakes, air systems, drivelines, electrical troubleshooting, and DOT-ready maintenance.
+            </p>
+            <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-[#d4af37]">
+              View Details &amp; Call Kit <span>&rarr;</span>
+            </span>
+          </button>
+
+          <!-- Card 2: Heavy Equipment & Ag/Mining Service -->
+          <button
+            type="button"
+            onclick="openServiceModal('equipment')"
+            class="service-card group text-left bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl border border-[#d1d5db] hover:border-[#d4af37] transition duration-200 flex flex-col p-7 cursor-pointer"
+          >
+            <div class="w-14 h-14 rounded-lg bg-[#0c1829] border border-[#d4af37]/60 flex items-center justify-center mb-6 group-hover:bg-[#123a6f] transition">
+              <svg class="w-7 h-7 text-[#d4af37]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437l1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-extrabold text-[#0c1829] mb-2.5 group-hover:text-[#123a6f] transition">Heavy Equipment &amp; Ag/Mining Service</h3>
+            <p class="text-sm text-[#374151] leading-relaxed mb-5 flex-1">
+              Skid steers, combines, tractors, loaders, hydraulics, heavy welding, and fast on-site field repair to minimize downtime.
+            </p>
+            <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-[#d4af37]">
+              View Details &amp; Call Kit <span>&rarr;</span>
+            </span>
+          </button>
+
+          <!-- Card 3: Commercial Tires & Parts -->
+          <button
+            type="button"
+            onclick="openServiceModal('tires')"
+            class="service-card group text-left bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl border border-[#d1d5db] hover:border-[#d4af37] transition duration-200 flex flex-col p-7 cursor-pointer"
+          >
+            <div class="w-14 h-14 rounded-lg bg-[#0c1829] border border-[#d4af37]/60 flex items-center justify-center mb-6 group-hover:bg-[#123a6f] transition">
+              <svg class="w-7 h-7 text-[#d4af37]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v6m0 6v6m9-9h-6m-6 0H3"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-extrabold text-[#0c1829] mb-2.5 group-hover:text-[#123a6f] transition">Commercial Tires &amp; Parts</h3>
+            <p class="text-sm text-[#374151] leading-relaxed mb-5 flex-1">
+              Heavy-duty semi, trailer, and ag tires, mounting, flat replacements, and parts sourcing directly through Thomas.
+            </p>
+            <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-[#d4af37]">
+              View Details &amp; Call Thomas <span>&rarr;</span>
+            </span>
+          </button>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- 6. DYNAMIC GALLERY SECTION                            -->
+    <!-- ===================================================== -->
+    <section id="gallery" class="relative z-10 bg-white py-16 sm:py-24 px-5">
+      <div class="max-w-[1160px] mx-auto">
+        <div class="text-center mb-12">
+          <p class="text-xs sm:text-sm font-extrabold uppercase tracking-[0.3em] text-[#d4af37] mb-3">
+            Our Work
+          </p>
+          <h2 class="text-3xl sm:text-4xl font-black text-[#0c1829] tracking-tight">
+            Gallery
+          </h2>
+        </div>
+
+        <!-- Dynamic Gallery Grid Container (populated via JS) -->
+        <div id="dynamicGalleryGrid" class="grid gap-4"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- 7. REVIEWS CTA BAND (HONEST — NO FAKE REVIEWS)        -->
+    <!-- ===================================================== -->
+    <section id="reviews" class="relative z-10 bg-[#f4f5f7] py-16 sm:py-20 px-5 border-t border-[#d1d5db]/60">
+      <div class="max-w-[780px] mx-auto text-center">
+        <p class="text-xs sm:text-sm font-extrabold uppercase tracking-[0.3em] text-[#d4af37] mb-3">
+          Customer Feedback
+        </p>
+        <h2 class="text-3xl sm:text-4xl font-black text-[#0c1829] tracking-tight mb-4">
+          Read or Leave a Google Review
+        </h2>
+        <div class="w-16 h-1 bg-[#d4af37] mx-auto rounded mb-6"></div>
+        <p class="text-base sm:text-lg text-[#374151] leading-relaxed mb-8">
+          We value honest feedback from the drivers, farmers, and operators we serve across Southern Illinois. Had work done at Brantley Repair LLC? Share your experience on Google.
+        </p>
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Brantley+Repair+2895+US+Route+45+Harrisburg+IL+62946"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2 bg-[#123a6f] hover:bg-[#1a4b8c] text-white font-bold text-base px-8 py-4 rounded shadow-lg border border-transparent hover:border-[#d4af37] transition"
+        >
+          <svg class="w-5 h-5 text-[#f0c94f]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+          </svg>
+          <span>Leave Us a Review on Google</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================== -->
+  <!-- 8. 3-COLUMN OBSIDIAN FOOTER + NAVY COPYRIGHT BAR      -->
+  <!-- ===================================================== -->
+  <footer id="contact" class="relative z-10 bg-[#070b12] text-[#d1d5db]">
+    <div class="max-w-[1160px] mx-auto px-5 py-16 grid grid-cols-1 md:grid-cols-3 gap-12">
+
+      <!-- Column 1: Stacked Wordmark -->
+      <div class="flex flex-col items-start">
+        <a href="#home" onclick="setActiveNav('home')" class="inline-flex flex-col leading-none select-none">
+          <span class="text-3xl font-black tracking-wide text-[#d1d5db]">BRANTLEY</span>
+          <span class="text-sm font-extrabold tracking-[0.28em] text-[#d4af37] mt-1">REPAIR LLC</span>
+        </a>
+        <p class="mt-4 text-sm text-[#9ca3af] max-w-xs leading-relaxed">
+          Heavy-duty truck repair, commercial tires, and farm, skid steer, combine, and mining equipment service in Harrisburg, IL.
+        </p>
+      </div>
+
+      <!-- Column 2: Explore -->
+      <div>
+        <h3 class="text-xs font-extrabold uppercase tracking-[0.22em] text-[#d4af37] mb-5">Explore</h3>
+        <ul class="space-y-3 text-sm font-medium">
+          <li><a href="#home" onclick="setActiveNav('home')" class="hover:text-[#f0c94f] transition">Home</a></li>
+          <li><a href="#about" onclick="setActiveNav('about')" class="hover:text-[#f0c94f] transition">About Us</a></li>
+          <li><a href="#services" onclick="setActiveNav('services')" class="hover:text-[#f0c94f] transition">Services</a></li>
+          <li><a href="#gallery" onclick="setActiveNav('gallery')" class="hover:text-[#f0c94f] transition">Gallery</a></li>
+          <li><a href="#reviews" onclick="setActiveNav('reviews')" class="hover:text-[#f0c94f] transition">Reviews</a></li>
+          <li><a href="#contact" onclick="setActiveNav('contact')" class="hover:text-[#f0c94f] transition">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Contact Info -->
+      <div>
+        <h3 class="text-xs font-extrabold uppercase tracking-[0.22em] text-[#d4af37] mb-5">Contact Info</h3>
+        <div class="space-y-2.5 text-sm">
+          <p>
+            <span class="text-white font-semibold">Kit</span> (Operations &amp; Quotes):<br>
+            <a href="tel:+16188413229" class="text-[#f0c94f] hover:underline font-bold">(618) 841-3229</a>
+          </p>
+          <p>
+            <span class="text-white font-semibold">Thomas</span> (Parts &amp; Tires):<br>
+            <a href="tel:+16188411778" class="text-[#f0c94f] hover:underline font-bold">(618) 841-1778</a>
+          </p>
+          <p class="pt-1">
+            <a href="mailto:brantleykit@gmail.com" class="hover:text-white transition">brantleykit@gmail.com</a>
+          </p>
+          <p>
+            2895 US Route 45<br>
+            Harrisburg, Illinois 62946
+          </p>
+          <p class="text-xs text-[#9ca3af] pt-1">
+            Mon&ndash;Fri: 8:00 AM &ndash; 5:00 PM &bull; Saturday: By Appointment Only &bull; Sun: Closed
+          </p>
+
+          <!-- Social Icons (Facebook & Google) -->
+          <div class="flex items-center gap-3 pt-3">
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Brantley Repair LLC on Facebook"
+              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#123a6f] hover:bg-[#d4af37] text-white hover:text-[#070b12] transition"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/>
+              </svg>
+            </a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=2895+US+Route+45+Harrisburg+IL+62946"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Brantley Repair LLC on Google"
+              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#123a6f] hover:bg-[#d4af37] text-white hover:text-[#070b12] transition"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom Deep Navy Copyright Bar -->
+    <div class="relative z-10 bg-[#0c1829] border-t border-white/10 py-4 px-5">
+      <div class="max-w-[1160px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#d1d5db]">
+        <p>&copy; 2026 All Rights Reserved | Brantley Repair LLC</p>
+        <p class="text-[#d4af37] font-semibold">Harrisburg, IL</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================== -->
+  <!-- CALL US / REQUEST A SERVICE MODAL                     -->
+  <!-- ===================================================== -->
+  <div id="callModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4" role="dialog" aria-modal="true" aria-labelledby="callModalTitle" onclick="if (event.target === this) closeCallModal()">
+    <div class="bg-[#0c1829] text-white border border-[#d4af37] border-t-4 border-t-[#f0c94f] rounded-lg max-w-sm w-full p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 mb-5">
+        <div>
+          <p class="text-[11px] font-extrabold uppercase tracking-[0.22em] text-[#d4af37]">Brantley Repair LLC</p>
+          <h3 id="callModalTitle" class="text-xl font-black text-white mt-0.5">Request A Service</h3>
+        </div>
+        <button type="button" onclick="closeCallModal()" class="text-[#d1d5db] hover:text-white text-2xl leading-none font-bold px-1 cursor-pointer" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="space-y-3">
+        <a href="tel:+16188413229" class="block w-full text-center bg-[#123a6f] hover:bg-[#1a4b8c] border border-[#d4af37] text-white px-4 py-3.5 rounded transition shadow">
+          <span class="block text-[11px] font-bold uppercase tracking-wider text-[#f0c94f]">Kit &mdash; Operations &amp; Quotes</span>
+          <span class="block text-lg font-black mt-0.5">(618) 841-3229</span>
+        </a>
+        <a href="tel:+16188411778" class="block w-full text-center bg-[#070b12] hover:bg-[#162840] border border-[#d1d5db]/40 text-white px-4 py-3.5 rounded transition shadow">
+          <span class="block text-[11px] font-bold uppercase tracking-wider text-[#d4af37]">Thomas &mdash; Parts &amp; Tires</span>
+          <span class="block text-lg font-black mt-0.5">(618) 841-1778</span>
+        </a>
+      </div>
+
+      <div class="mt-5 pt-4 border-t border-white/10 text-xs text-[#d1d5db] text-center space-y-1">
+        <p class="font-semibold text-white">2895 US Route 45, Harrisburg, IL 62946</p>
+        <p>Mon&ndash;Fri: 8AM&ndash;5PM &bull; Sat: By Appointment Only</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================== -->
+  <!-- SERVICE DETAIL MODAL                                  -->
+  <!-- ===================================================== -->
+  <div id="serviceModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4" role="dialog" aria-modal="true" aria-labelledby="serviceModalTitle" onclick="if (event.target === this) closeServiceModal()">
+    <div class="bg-[#0c1829] text-white border border-[#d4af37] border-t-4 border-t-[#f0c94f] rounded-lg max-w-md w-full p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 mb-4">
+        <div>
+          <p class="text-[11px] font-extrabold uppercase tracking-[0.22em] text-[#d4af37]">Service Details</p>
+          <h3 id="serviceModalTitle" class="text-xl font-black text-white mt-0.5"></h3>
+        </div>
+        <button type="button" onclick="closeServiceModal()" class="text-[#d1d5db] hover:text-white text-2xl leading-none font-bold px-1 cursor-pointer" aria-label="Close modal">&times;</button>
+      </div>
+      <p id="serviceModalDesc" class="text-sm text-[#d1d5db] leading-relaxed mb-4"></p>
+      <ul id="serviceModalList" class="text-sm text-white space-y-1.5 mb-6 list-disc list-inside"></ul>
+      <a id="serviceModalCallBtn" href="tel:+16188413229" class="block w-full text-center bg-[#123a6f] hover:bg-[#1a4b8c] border border-[#d4af37] text-white px-4 py-3.5 rounded transition shadow">
+        <span id="serviceModalCallLabel" class="block text-[11px] font-bold uppercase tracking-wider text-[#f0c94f]"></span>
+        <span id="serviceModalCallNum" class="block text-lg font-black mt-0.5"></span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ===================================================== -->
+  <!-- GALLERY LIGHTBOX MODAL                                -->
+  <!-- ===================================================== -->
+  <div id="lightboxModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/90 p-4" role="dialog" aria-modal="true" aria-label="Gallery Image Preview" onclick="if (event.target === this) closeLightbox()">
+    <div class="relative max-w-3xl w-full">
+      <button type="button" onclick="closeLightbox()" class="absolute -top-10 right-0 text-white hover:text-[#d4af37] text-3xl font-bold leading-none cursor-pointer" aria-label="Close lightbox">&times;</button>
+      <img id="lightboxImg" src="" alt="" class="w-full max-h-[80vh] object-contain rounded border-2 border-[#d4af37] bg-[#070b12]">
+      <p id="lightboxCaption" class="text-center text-sm text-[#d1d5db] mt-3 font-medium"></p>
+    </div>
+  </div>
+
+  <script>
+    // === SERVICE MODAL CONTENT ===
+    const serviceData = {
+      truck: {
+        title: 'Heavy-Duty Truck & Trailer Repair',
+        desc: 'Complete diagnostics, mechanical repairs, and preventive maintenance to keep your fleet DOT-ready and on the road.',
+        bullets: [
+          'Diesel engine & computer diagnostics',
+          'Brakes, air systems & suspension',
+          'Drivelines, clutches & transmissions',
+          'Electrical troubleshooting & trailer repair',
+          'Scheduled fleet preventive maintenance'
+        ],
+        label: 'Call Kit — Operations & Quotes',
+        num: '(618) 841-3229',
+        tel: 'tel:+16188413229'
+      },
+      equipment: {
+        title: 'Heavy Equipment & Ag/Mining Service',
+        desc: 'Dependable in-shop and on-site repair for agricultural, construction, and heavy industrial mining machinery.',
+        bullets: [
+          'Tractors, combines & ag implements',
+          'Skid steers, loaders & excavators',
+          'Hydraulic hoses, cylinders & pumps',
+          'Heavy welding & fabrication',
+          'On-site field service across Southern IL'
+        ],
+        label: 'Call Kit — Operations & Quotes',
+        num: '(618) 841-3229',
+        tel: 'tel:+16188413229'
+      },
+      tires: {
+        title: 'Commercial Tires & Parts',
+        desc: 'Fast sourcing, mounting, and replacement for commercial semi, trailer, and agricultural tires—plus heavy-duty parts.',
+        bullets: [
+          'Steer, drive & trailer semi tires',
+          'Agricultural & heavy equipment tires',
+          'Mounting, balancing & flat repairs',
+          'Heavy-duty truck & equipment parts',
+          'Direct stock checks & pricing'
+        ],
+        label: 'Call Thomas — Parts & Tires',
+        num: '(618) 841-1778',
+        tel: 'tel:+16188411778'
+      }
+    };
+
+    // === DYNAMIC GALLERY DATA ===
+    const fallbackGalleryItems = [
+      {
+        src: 'brr.jpg',
+        fallback: 'https://placehold.co/800x520/0c1829/d4af37?text=Heavy+Equipment+Crane+Service',
+        caption: 'On-Site Heavy Equipment Crane & Field Service'
+      },
+      {
+        src: 'BrantleyRepair Back.jpeg',
+        fallback: 'https://placehold.co/800x520/070b12/d1d5db?text=Brantley+Repair+LLC+Shop',
+        caption: 'Brantley Repair LLC Shop & Service Identity'
+      }
+    ];
+
+    let liveGalleryItems = fallbackGalleryItems;
+
+    // Render gallery grid with automatic column scaling based on photo count
+    function renderGallery(items) {
+      const grid = document.getElementById('dynamicGalleryGrid');
+      const count = items.length;
+
+      let gridClass = 'grid gap-4 ';
+      let aspectClass = 'aspect-square';
+
+      if (count <= 1) {
+        gridClass += 'grid-cols-1 max-w-2xl mx-auto';
+        aspectClass = 'aspect-[16/10]';
+      } else if (count === 2) {
+        gridClass += 'grid-cols-1 md:grid-cols-2';
+        aspectClass = 'aspect-[16/10]';
+      } else if (count === 3) {
+        gridClass += 'grid-cols-1 sm:grid-cols-3';
+        aspectClass = 'aspect-[4/3]';
+      } else {
+        gridClass += 'grid-cols-2 lg:grid-cols-4';
+        aspectClass = 'aspect-square';
+      }
+
+      grid.className = gridClass;
+
+      grid.innerHTML = items.map(item => `
+        <button
+          type="button"
+          onclick="openLightbox('${item.src.replace(/'/g, "\\'")}', '${item.caption.replace(/'/g, "\\'")}', '${item.fallback.replace(/'/g, "\\'")}')"
+          class="gallery-tile group relative ${aspectClass} overflow-hidden rounded-lg bg-[#0c1829] border border-[#d1d5db] hover:border-[#d4af37] shadow-sm hover:shadow-xl transition cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#d4af37]"
+        >
+          <img
+            src="${item.src}"
+            alt="${item.caption}"
+            class="w-full h-full object-cover transition-transform duration-300"
+            onerror="this.onerror=null; this.src='${item.fallback}';"
+          >
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#070b12]/90 via-[#070b12]/50 to-transparent p-3 sm:p-4 text-left">
+            <p class="text-xs sm:text-sm font-bold text-white leading-snug">${item.caption}</p>
+          </div>
+        </button>
+      `).join('');
+    }
+
+    // Attempt to load gallery.json silently in production; fall back to local assets
+    async function initGallery() {
+      try {
+        const res = await fetch('gallery.json', { cache: 'no-store' });
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data) && data.length > 0) {
+            liveGalleryItems = data.map(entry => ({
+              src: entry.file || entry.src,
+              fallback: entry.fallback || 'https://placehold.co/600x600/0c1829/d4af37?text=Brantley+Repair',
+              caption: entry.caption || 'Brantley Repair LLC'
+            }));
+          }
+        }
+      } catch (err) {
+        // Silently fall back to confirmed local images
+      }
+      renderGallery(liveGalleryItems);
+    }
+
+    // === NAV & INTERACTION HANDLERS ===
+    function setActiveNav(id) {
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.classList.toggle('active', link.dataset.nav === id);
+      });
+    }
+
+    function toggleTopCallMenu(e) {
+      e.stopPropagation();
+      const menu = document.getElementById('topCallMenu');
+      const btn = document.getElementById('topCallBtn');
+      const chevron = document.getElementById('topCallChevron');
+      const isHidden = menu.classList.contains('hidden');
+
+      menu.classList.toggle('hidden', !isHidden);
+      btn.setAttribute('aria-expanded', String(isHidden));
+      chevron.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+    }
+
+    function closeTopCallMenu() {
+      const menu = document.getElementById('topCallMenu');
+      const btn = document.getElementById('topCallBtn');
+      const chevron = document.getElementById('topCallChevron');
+      if (menu && !menu.classList.contains('hidden')) {
+        menu.classList.add('hidden');
+        btn.setAttribute('aria-expanded', 'false');
+        chevron.style.transform = 'rotate(0deg)';
+      }
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      const btn = document.getElementById('mobileMenuBtn');
+      const openIcon = document.getElementById('hamburgerIcon');
+      const closeIcon = document.getElementById('closeMenuIcon');
+      const isHidden = menu.classList.contains('hidden');
+
+      menu.classList.toggle('hidden', !isHidden);
+      openIcon.classList.toggle('hidden', isHidden);
+      closeIcon.classList.toggle('hidden', !isHidden);
+      btn.setAttribute('aria-expanded', String(isHidden));
+    }
+
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      if (menu && !menu.classList.contains('hidden')) {
+        toggleMobileMenu();
+      }
+    }
+
+    function openCallModal() {
+      closeTopCallMenu();
+      document.getElementById('callModal').classList.remove('hidden');
+    }
+
+    function closeCallModal() {
+      document.getElementById('callModal').classList.add('hidden');
+    }
+
+    function openServiceModal(key) {
+      const data = serviceData[key];
+      if (!data) return;
+      document.getElementById('serviceModalTitle').textContent = data.title;
+      document.getElementById('serviceModalDesc').textContent = data.desc;
+      document.getElementById('serviceModalList').innerHTML = data.bullets.map(item => `<li>${item}</li>`).join('');
+      document.getElementById('serviceModalCallLabel').textContent = data.label;
+      document.getElementById('serviceModalCallNum').textContent = data.num;
+      document.getElementById('serviceModalCallBtn').href = data.tel;
+      document.getElementById('serviceModal').classList.remove('hidden');
+    }
+
+    function closeServiceModal() {
+      document.getElementById('serviceModal').classList.add('hidden');
+    }
+
+    function openLightbox(src, caption, fallback) {
+      const img = document.getElementById('lightboxImg');
+      img.onerror = function () {
+        this.onerror = null;
+        this.src = fallback || 'https://placehold.co/800x600/0c1829/d4af37?text=Brantley+Repair';
+      };
+      img.src = src;
+      img.alt = caption;
+      document.getElementById('lightboxCaption').textContent = caption;
+      document.getElementById('lightboxModal').classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.add('hidden');
+    }
+
+    document.addEventListener('click', function (e) {
+      const topWrap = document.getElementById('topCallWrapper');
+      if (topWrap && !topWrap.contains(e.target)) closeTopCallMenu();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        closeCallModal();
+        closeServiceModal();
+        closeLightbox();
+        closeTopCallMenu();
+      }
+    });
+
+    // Initialize dynamic gallery on load
+    document.addEventListener('DOMContentLoaded', initGallery);
+  </script>
+</body>
+</html>
